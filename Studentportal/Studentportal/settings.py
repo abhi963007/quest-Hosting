@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-t_drsfikix17$4nxy3ed8$8j4!abl!m#+(^del3mz)(-xq7iuy
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -119,6 +119,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 AUTH_USER_MODEL = 'Home.User'  # Custom user model appname.Modelname
 LOGIN_URL = 'student_login'
 LOGIN_REDIRECT_URL = 'student_home'
